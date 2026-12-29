@@ -12,3 +12,6 @@ python -m pip install -r requirements.txt
 
 Deactivate virtual environment
 deactivate
+
+Add requirements
+python -m pip freeze > requirements.txt
